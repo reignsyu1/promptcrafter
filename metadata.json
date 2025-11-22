@@ -1,0 +1,5 @@
+{
+  "name": "PromptCraft",
+  "description": "A professional tool that transforms simple user intents into comprehensive, structured prompt engineering templates (Role, Context, Rules, Examples) using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
